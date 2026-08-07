@@ -1,0 +1,97 @@
+/* ============================================
+   Tailwind CSS 入口
+   ============================================ */
+@import 'tailwindcss';
+
+/* ============================================
+   暗色模式配置
+   ============================================ */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================================
+   全局根样式
+   ============================================ */
+:root {
+  color: #1e293b;
+  background: #f6f7f9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark {
+  color: #e8edf5;
+  background: #0d1117;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: #f6f7f9;
+}
+
+html.dark {
+  background: #0d1117;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #f6f7f9;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+}
+
+body.dark {
+  background: #0d1117;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* ============================================
+   背景 - 极简
+   ============================================ */
+.dashboard-bg {
+  background: #f6f7f9;
+}
+
+.dark .dashboard-bg {
+  background: #0d1117;
+}
+
+/* ============================================
+   弹窗动画
+   ============================================ */
+.dialog-fade-enter-active,
+.dialog-fade-leave-active {
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease;
+}
+
+.dialog-fade-enter-from,
+.dialog-fade-leave-to {
+  opacity: 0;
+}
+
+.dialog-fade-enter-from section,
+.dialog-fade-leave-to section {
+  transform: scale(.96) translateY(6px);
+}
