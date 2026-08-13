@@ -174,7 +174,7 @@
   },
   {
     "name": "LDAP 信息",
-    "desc": "LDAP 信息展示",
+    "desc": "LDAP信息展示",
     "category": "Identity",
     "icon": "mdi:account-key-outline",
     "type": "dialog",
@@ -235,5 +235,13 @@
     "icon": "mdi:account-cog-outline",
     "type": "link",
     "url": "https://ldap.example.com/ldapadmin/"
+  },
+  {
+    "name": "Authentik",
+    "desc": "SSO单点登录管理工具",
+    "category": "Identity",
+    "icon": "simple-icons:authentik",
+    "type": "link",
+    "url": "https://sso.example.com/"
   }
 ]
