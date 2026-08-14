@@ -40,6 +40,11 @@ export interface DialogContent {
    ============================================ */
 
 /**
+ * 认证方式标签
+ */
+export type AuthTag = 'SSO' | 'LDAP' | 'Password' | 'None'
+
+/**
  * 应用条目
  * 描述一个可访问的应用或服务
  */
@@ -58,4 +63,6 @@ export interface AppEntry {
   url?: string
   /** 弹窗内容配置（type 为 'dialog' 时使用） */
   dialog?: DialogContent
+  /** 认证方式标签 */
+  tags?: AuthTag[]
 }

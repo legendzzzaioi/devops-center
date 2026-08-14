@@ -5,7 +5,8 @@
     "category": "DevOps",
     "icon": "simple-icons:gitlab",
     "type": "link",
-    "url": "https://gitlab.example.com/"
+    "url": "https://gitlab.example.com/",
+    "tags": ["SSO", "LDAP"]
   },
   {
     "name": "Jenkins",
@@ -13,7 +14,8 @@
     "category": "DevOps",
     "icon": "simple-icons:jenkins",
     "type": "link",
-    "url": "https://jenkins.example.com/"
+    "url": "https://jenkins.example.com/",
+    "tags": ["SSO"]
   },
   {
     "name": "Nacos",
@@ -21,7 +23,8 @@
     "category": "DevOps",
     "icon": "simple-icons:alibabacloud",
     "type": "link",
-    "url": "https://nacos.example.com/nacos/"
+    "url": "https://nacos.example.com/nacos/",
+    "tags": ["Password"]
   },
   {
     "name": "Nexus",
@@ -29,7 +32,8 @@
     "category": "DevOps",
     "icon": "simple-icons:sonatype",
     "type": "link",
-    "url": "https://nexus.example.com/"
+    "url": "https://nexus.example.com/",
+    "tags": ["LDAP"]
   },
     {
     "name": "Yearning",
@@ -37,7 +41,8 @@
     "category": "DevOps",
     "icon": "mdi:database-search-outline",
     "type": "link",
-    "url": "https://db.example.com/"
+    "url": "https://db.example.com/",
+    "tags": ["SSO", "LDAP"]
   },
   {
     "name": "SonarQube",
@@ -45,7 +50,8 @@
     "category": "DevOps",
     "icon": "simple-icons:sonarqube",
     "type": "link",
-    "url": "https://sonarqube.example.com/"
+    "url": "https://sonarqube.example.com/",
+    "tags": ["SSO"]
   },
   {
     "name": "SkyWalking",
@@ -53,7 +59,8 @@
     "category": "DevOps",
     "icon": "simple-icons:apache",
     "type": "link",
-    "url": "https://skywalking.example.com/"
+    "url": "https://skywalking.example.com/",
+    "tags": []
   },
 
   {
@@ -62,7 +69,8 @@
     "category": "DevOps",
     "icon": "simple-icons:grafana",
     "type": "link",
-    "url": "https://grafana.example.com/explore?schemaVersion=1&panes=%7B%2220m%22%3A%7B%22datasource%22%3A%22ffrh7jemdtds0d%22%2C%22queries%22%3A%5B%7B%22refId%22%3A%22A%22%2C%22expr%22%3A%22%22%2C%22queryType%22%3A%22range%22%2C%22datasource%22%3A%7B%22type%22%3A%22loki%22%2C%22uid%22%3A%22ffrh7jemdtds0d%22%7D%2C%22editorMode%22%3A%22builder%22%2C%22direction%22%3A%22backward%22%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D&orgId=1"
+    "url": "https://grafana.example.com/explore?schemaVersion=1&panes=%7B%2220m%22%3A%7B%22datasource%22%3A%22ffrh7jemdtds0d%22%2C%22queries%22%3A%5B%7B%22refId%22%3A%22A%22%2C%22expr%22%3A%22%22%2C%22queryType%22%3A%22range%22%2C%22datasource%22%3A%7B%22type%22%3A%22loki%22%2C%22uid%22%3A%22ffrh7jemdtds0d%22%7D%2C%22editorMode%22%3A%22builder%22%2C%22direction%22%3A%22backward%22%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D&orgId=1",
+    "tags": ["SSO", "LDAP"]
   },
   {
     "name": "Loki 日志推送地址",
@@ -82,7 +90,8 @@
           "value": "3100"
         }
       ]
-    }
+    },
+    "tags": []
   },
   {
     "name": "Harbor",
@@ -90,7 +99,8 @@
     "category": "DevOps",
     "icon": "simple-icons:harbor",
     "type": "link",
-    "url": "https://harbor.example.com/"
+    "url": "https://harbor.example.com/",
+    "tags": ["SSO"]
   },
   {
     "name": "VPN",
@@ -98,7 +108,8 @@
     "category": "DevOps",
     "icon": "mdi:vpn",
     "type": "link",
-    "url": "https://gitlab.example.com/devops/openvpn-guide"
+    "url": "https://gitlab.example.com/devops/openvpn-guide",
+    "tags": ["LDAP"]
   },
   {
     "name": "LDAP",
@@ -114,7 +125,8 @@
     "category": "项目管理",
     "icon": "mdi:clipboard-check-outline",
     "type": "link",
-    "url": "https://zentao.example.com/zentao/"
+    "url": "https://zentao.example.com/zentao/",
+    "tags": ["Password"]
   },
   {
     "name": "Rancher",
@@ -122,7 +134,8 @@
     "category": "Kubernetes & Cloud",
     "icon": "simple-icons:rancher",
     "type": "link",
-    "url": "https://rancher.example.com/"
+    "url": "https://rancher.example.com/",
+    "tags": ["SSO"]
   },
   {
     "name": "Grafana",
@@ -130,7 +143,8 @@
     "category": "监控",
     "icon": "simple-icons:grafana",
     "type": "link",
-    "url": "https://grafana.example.com/dashboards"
+    "url": "https://grafana.example.com/dashboards",
+    "tags": ["SSO", "LDAP"]
   },
   {
     "name": "Prometheus",
@@ -154,7 +168,8 @@
     "category": "基础设施",
     "icon": "simple-icons:proxmox",
     "type": "link",
-    "url": "https://proxmox.example.com:8006/"
+    "url": "https://proxmox.example.com:8006/",
+    "tags": ["Password"]
   },
   {
     "name": "Proxmox Backup Server",
@@ -162,7 +177,8 @@
     "category": "基础设施",
     "icon": "mdi:backup-restore",
     "type": "link",
-    "url": "https://pbs.example.com:8007/"
+    "url": "https://pbs.example.com:8007/",
+    "tags": ["Password"]
   },
   {
     "name": "Proxmox Datacenter Manager",
@@ -170,7 +186,8 @@
     "category": "基础设施",
     "icon": "mdi:server-network",
     "type": "link",
-    "url": "https://pdm.example.com:8443/"
+    "url": "https://pdm.example.com:8443/",
+    "tags": ["Password"]
   },
   {
     "name": "LDAP 信息",
@@ -226,7 +243,8 @@
           "value": "岗位"
         }
       ]
-    }
+    },
+    "tags": []
   },
   {
     "name": "phpLDAPAdmin",
@@ -234,7 +252,8 @@
     "category": "Identity",
     "icon": "mdi:account-cog-outline",
     "type": "link",
-    "url": "https://ldap.example.com/ldapadmin/"
+    "url": "https://ldap.example.com/ldapadmin/",
+    "tags": ["Password"]
   },
   {
     "name": "Authentik",
@@ -242,6 +261,7 @@
     "category": "Identity",
     "icon": "simple-icons:authentik",
     "type": "link",
-    "url": "https://sso.example.com/"
+    "url": "https://sso.example.com/",
+    "tags": ["LDAP"]
   }
 ]
