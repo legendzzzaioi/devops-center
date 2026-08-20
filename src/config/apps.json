@@ -163,6 +163,15 @@
     "url": "https://alertmanager.example.com/"
   },
   {
+    "name": "OpenVAS",
+    "desc": "漏洞扫描与安全管理",
+    "category": "监控",
+    "icon": "mdi:shield-alert-outline",
+    "type": "link",
+    "url": "https://openvas.example.com/",
+    "tags": ["LDAP"]
+  },
+  {
     "name": "Proxmox",
     "desc": "虚拟化平台",
     "category": "基础设施",
