@@ -172,6 +172,15 @@
     "tags": ["LDAP"]
   },
   {
+    "name": "Wazuh",
+    "desc": "主机安全与SIEM平台",
+    "category": "监控",
+    "icon": "mdi:shield-check",
+    "type": "link",
+    "url": "https://wazuh.example.com/",
+    "tags": ["LDAP"]
+  },
+  {
     "name": "Proxmox",
     "desc": "虚拟化平台",
     "category": "基础设施",
